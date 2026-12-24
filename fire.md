@@ -37,7 +37,7 @@ Em cada uma deve ter a seguinte atitude:
 - O nível de dificuldade deve estar um pouco acima do seu nível atual. A dificuldade deve ser aumentada progressivamente.
 - O cérebro é plástico, ele se adapta à situação específica a que está acostumado a praticar com feedback e correção, portanto devemos aumentar o nível de dificuldade a medida em que vamos apresentando domínio sobre a habilidade específica em questão. A prática refina progressivamente nossa intuição e representação mental sobre o assunto específico.
 - Para integrar as práticas específicas, é bom desenhar exercícios variados e praticá-los sem saber qual habilidade específica é necessária (*prática intercalada*).
-- Devemos focar sempre nos nossos pontos fraco então corrigi-los e praticá-los por meio de exercícios específicos. Quando temos dificuldade em algo, é exatamente aí que devemos nos esforçar ao máximo (desde que o ponto fraco seja relevante).
+- Devemos focar sempre nos nossos pontos fracos, então corrigi-los e praticá-los por meio de exercícios específicos. Quando temos dificuldade em algo, é exatamente aí que devemos nos esforçar ao máximo (desde que o ponto fraco seja relevante).
 - Decomponha a tarefa em que se tem dificuldade em seus componentes mais básicos/específicos e desenhe exercícios/treinos para aprender cada uma das habilidades necessárias, usando o ciclo de tentativa, feedback, ajuste e tentativa da prática deliberada.
 - Só assim melhoraremos a intuição e a representação mental da habilidade que se quer dominar.
 

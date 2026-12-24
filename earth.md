@@ -1,6 +1,4 @@
-# Aprendizagem — 5 elementos para o pensamento eficaz
-
-## Pedra
+# Pedra
 
 - O conhecimento como uma pedra sólida.
 - Sempre volte ao básico.
