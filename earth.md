@@ -6,9 +6,11 @@
 - Sempre volte ao básico.
 - Se existe um problema ou assunto que não se consegue resolver, significa que tem um problema menor que não se está conseguindo resolver.
 - **Aprender é construir.**
-- Escreva! Quando quiser aprender algo de verdade, escreva. O aprendizado se dá pela evocação.
+- Escreva! Quando quiser aprender algo de verdade, escreva tudo sem consultar material. O aprendizado se dá pela evocação e construção independente sem consulta.
 - Ler é como olhar um mapa, escrever é você mesmo percorrendo a mata e construindo a estrada.
-- Ler é como olhar um carro sendo montado, tudo parecerá óbvio até você tentar. Já escrever de memória é você tentando montar o carro você mesmo, aí é que verá se sabe mesmo.
+- Ler é como olhar um carro sendo montado, tudo parecerá óbvio até você tentar. Já escrever de memória é você tentando montar o carro você mesmo, aí é que verá se sabe mesmo. Para ver se aprendemos temos que ser capazes de reproduzir de forma independente o conhecimento adquirido.
+- Quando quiser aprender algo profundamente, tente reconstruí-lo sem consultar a fonte. Escreva, explique, deduza, desenhe ou demonstre. Depois, compare sua reconstrução com a fonte original e corrija suas lacunas.
+- Use todos os seus sentidos se necessário para aprender algo. Imagens vívidas (quanto mais melhor), gráficos, desenhos, esquemas, diagramas. 
 - Todo conhecimento é uma miríade de coisas mais básicas, sempre quebre o problema ou o assunto em seus componentes mais básicos, quebre, quebre, quebre e entenda cada uma profundamente.
 - Escreva sobre cada uma o máximo que souber, apenas assim, com o uso e a evocação desse conhecimento, é que tal conhecimento será enraizado no seu cérebro.
 - Todo conhecimento complexo é uma composição de inúmeros conhecimentos mais básicos.
@@ -16,7 +18,7 @@
 - Quebre o conhecimento em suas ideias mais básicas e entenda cada uma profundamente.
 - Decomponha o problema ou conhecimento até que cada uma das suas componentes se torne trivial para explicar e escrever.
 - Use o conhecimento tanto quanto possível, teste-o e ponha-o à prova. Quanto mais utilizá-lo e evocá-lo, mais enraizado ele ficará.
-- Sempre que estiver lendo sobre um assunto, nunca passe para o próximo assunto, linha ou parágrafo se não tiver entendido tudo antes. Se achar algo que não entendeu, pare e entenda antes de prosseguir.
+- Sempre que estiver lendo sobre um assunto, nunca passe para o próximo assunto/conceito seguinte antes de dominar o anterior. Se não tiver entendido tudo que veio antes, pare e entenda antes de prosseguir.
 - Crie o hábito de reproduzir/explicar/escrever o que leu de memória a cada parágrafo, antes de seguir para o próximo.
 
 ## Método de Pólya (ainda em Pedra)
